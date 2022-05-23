@@ -13,12 +13,14 @@ Each Logged-in User will have a profile that shows:
 * Their own profile photo
 * Their own posts
 
-Logged-In User can update and delete their own profile
+Logged-In User can 
+* Update their bio and profile photo
+* Delete their own profile
 
 ## Posts
 Logged-in Users can
 * Create posts
-* Read their own posts and others' posts
+* Read their own posts and posts of users they follow
 * Update the caption of their posts
 * Delete their own posts
 
@@ -26,7 +28,6 @@ Logged-in Users can
 Logged-in Users can
 * Create comments on the posts of the users they are following
 * Read comments on posts
-* Update their own comments
 * Delete their own comments
 
 ## Likes 
@@ -34,7 +35,8 @@ Logged-in Users can
 * View all likes for a particular post
 * Like/Delete Like for a particular post
 
-## Following & Photo feed
+## Following
 Logged-in Users can
 * Follow other users
 * Be followed by other users
+
