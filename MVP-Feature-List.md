@@ -30,8 +30,8 @@ Logged-in Users can
 
 ## Likes 
 Logged-in Users can
-> View all likes for a particular post
-> Like/Delete Like for a particular post
+* View all likes for a particular post
+* Like/Delete Like for a particular post
 
 ## Following & Photo feed
 Logged-in Users can
