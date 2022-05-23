@@ -12,6 +12,7 @@ Each Logged-in User will have a profile that shows:
 * Their own bio
 * Their own profile photo
 * Their own posts
+
 Logged-In User can update and delete their own profile
 
 ## Posts
