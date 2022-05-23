@@ -1,5 +1,3 @@
-# Feature List
-
 ## Login, Sign-Up, Demo Login
 Logged-out Users can
 * Be directed to a splash page displaying several recent stories.
