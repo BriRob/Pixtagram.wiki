@@ -6,4 +6,4 @@ Welcome to the Pixtagram wiki!
 
 [User Stories](./user-stories)
 
-[Database Schema](./DB-Schema)
+[Database Schema](./Pixtagram-DB-Schema)
