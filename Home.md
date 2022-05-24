@@ -4,6 +4,6 @@ Welcome to the Pixtagram wiki!
 
 [Front End Routes](./front-end-routes)
 
-[API Documentation](./api-documentation)
+[User Stories](./user-stories)
 
 [Database Schema](./DB-Schema)
