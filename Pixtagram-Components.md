@@ -10,28 +10,31 @@
 ## Sign-up Form
 * Demo User button
 * Input fields for email, full name, username, password, confirm password
-* Link to Login if you already have an account
+* Link to log in if you already have an account
 
 ## Feed
-* Navigation bar 
+* Navigation Bar 
 * Shows posts on left with their respective descriptions and likes
 * Suggestions on the right
 
 ## Individual Post
+* Navigation Bar
 * Image 
 * Comments and Likes displayed to the right
 * Input field to add a comment
 
 ## Profile
+* Navigation Bar
 * Shows signed-in user's Posts
 * Shows signed-in user's Bio
 * Shows profile picture
 * Number of posts
-* Number of followersd
+* Number of followers
 * Number of users the logged-in user follows
 * An Edit button for the profile
 
 ## Settings Page
+* Navigation Bar
 * Input fields for Name, Username, and Bio
 * Submit button
 * Delete Profile button
