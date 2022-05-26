@@ -12,6 +12,15 @@
 * Input fields for email, full name, username, password, confirm password
 * Link to log in if you already have an account
 
+# Navigation Bar
+* Logo far left
+* Search bar
+* Home Icon
+* Add Post button
+* Discover Compass (discover the profiles of the creators of Pixtagram!)
+* Likes Heart icon shows who you liked your posts 
+* Profile button that displays profile pic that redirects to userprofile
+
 ## Feed
 * Navigation Bar 
 * Shows posts on left with their respective descriptions and likes
