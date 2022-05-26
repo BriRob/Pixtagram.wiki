@@ -12,7 +12,7 @@
 * Input fields for email, full name, username, password, confirm password
 * Link to log in if you already have an account
 
-# Navigation Bar
+## Navigation Bar
 * Logo far left
 * Search bar
 * Home Icon
