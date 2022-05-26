@@ -7,3 +7,5 @@ Welcome to the Pixtagram wiki!
 [User Stories](./Pixtagram-user-stories)
 
 [Database Schema](./Pixtagram-DB-Schema)
+
+[Component List](./Pixtagram-Components)
