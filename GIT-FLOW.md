@@ -1,4 +1,4 @@
-# GIT FLOW
+# Git Flow
 
 ## Pull From a Teammates Branch:
 - They have to add and commit changes first
