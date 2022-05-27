@@ -9,3 +9,5 @@ Welcome to the Pixtagram wiki!
 [Database Schema](./Pixtagram-DB-Schema)
 
 [Component List](./Pixtagram-Components)
+
+[GIT FLOW](./Git-Flow)
