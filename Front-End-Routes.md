@@ -5,11 +5,11 @@
 * if the user is logged-in display the feed
 
 # User Profile
-## GET "/:username"
+## GET "/users/:userId"
 * check the database for a username that is unique
 
 # User EDIT/VIEW Profile
-## GET/POST "/:username/edit"
+## GET/POST "/users/:userId/edit"
 * displays a form to edit user profile
 
 # Viewing a Post
