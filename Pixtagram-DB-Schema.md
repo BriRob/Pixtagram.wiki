@@ -1,5 +1,6 @@
 
-![Pixtagram-3](https://user-images.githubusercontent.com/95192801/170726904-28607698-96c4-43ae-862e-0369c5db919b.png)
+![Pixtagram-4](https://user-images.githubusercontent.com/95192801/170734690-0fb042cd-8b29-4966-982b-c3e3df42e8ec.png)
+
 
 
 # DB Associations
