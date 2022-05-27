@@ -7,6 +7,10 @@
 * Demo User link
 * Link to sign up
 
+## Login Form
+* Input field for email
+* Input field for password
+
 ## Sign-up Form
 * Demo User button
 * Input fields for email, full name, username, password, confirm password
