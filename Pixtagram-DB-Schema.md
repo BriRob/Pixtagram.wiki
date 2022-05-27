@@ -1,4 +1,6 @@
-![Screen Shot 2022-05-25 at 16 15 49](https://user-images.githubusercontent.com/95192801/170368644-a4c5b154-66de-454a-88c4-89efcb47b81b.png)
+
+![Pixtagram-3](https://user-images.githubusercontent.com/95192801/170726904-28607698-96c4-43ae-862e-0369c5db919b.png)
+
 
 # DB Associations
 
