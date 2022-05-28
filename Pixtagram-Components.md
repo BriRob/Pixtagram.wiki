@@ -38,6 +38,7 @@
 
 ## Profile
 * Navigation Bar
+* Shows Full Name
 * Shows signed-in user's Posts
 * Shows signed-in user's Bio
 * Shows profile picture
