@@ -11,17 +11,17 @@
 pixtagram will work as our "main" without altering the real main. Team members should pull from pixtagram and merge pixtagram into their working branches using the following commands:
 
 1. update pixtagram branch on changes using:
-git checkout pixtagram
-git pull
+- `git checkout pixtagram`
+- `git pull`
 
 2. update user working branch using:
-git checkout <name of branch you want to work on>
-git merge pixtagram
+- `git checkout <name of branch you want to work on>`
+- `git merge pixtagram`
 
 3. when updating your branch to pixtagram use these commands:
-git add .
-git commit -m "insert your detailed comment here"
-git push
+- `git add .`
+- `git commit -m "insert your detailed comment here"`
+- `git push`
 
 4. on GitHub use a pull request for your updated branch to pixtagram:
 - click pull requests
