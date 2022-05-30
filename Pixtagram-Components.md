@@ -10,6 +10,7 @@
 ## Login Form
 * Input field for email
 * Input field for password
+* Include link to signup
 
 ## Sign-up Form
 * Demo User button
