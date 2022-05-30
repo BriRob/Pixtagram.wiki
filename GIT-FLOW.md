@@ -7,7 +7,7 @@
 
 
 
-##Creating a new "main"
+## Creating a new "main"
 pixtagram will work as our "main" without altering the real main. Team members should pull from pixtagram and merge pixtagram into their working branches using the following commands:
 
 1. update pixtagram branch on changes using:
