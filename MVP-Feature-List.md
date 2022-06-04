@@ -38,7 +38,7 @@ Logged-in Users can
 Logged-in Users can
 * Search for their friends on Pixtagram
 
-# Future Feature
+# Future Features
 ## Following
 Logged-in Users can
 * Follow other users
