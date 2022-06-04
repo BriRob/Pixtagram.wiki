@@ -1,7 +1,6 @@
 ## Login, Sign-Up, Demo Login
 Logged-out Users can
 * Be directed to a splash page displaying several recent stories.
-* Sign up: Will include inputs for bio and profile photo
 * Login and log out.
 * Use a demo login to try the site.
 * Users cannot view posts, comments, likes, and other features without logging in.
@@ -35,6 +34,11 @@ Logged-in Users can
 * View all likes for a particular post
 * Like/Delete Like for a particular post
 
+## Search
+Logged-in Users can
+* Search for their friends on Pixtagram
+
+# Future Feature
 ## Following
 Logged-in Users can
 * Follow other users
