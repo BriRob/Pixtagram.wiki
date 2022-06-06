@@ -74,13 +74,14 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 * Users can create comments on posts
 * users can read/view all of the comments on a post
 * Users can delete their comments on a posts
+- Help me
 
 ## Likes
 * Users can like posts
 * Users can remove likes on posts
 
 ## Search
-* Dynamic search-bar. Search-bar will change as user types.
+* Dynamic search bar. The search bar will change as the user types.
 * Search-bar will send users to profile. Search is based on usernames
 
 # Future Features
