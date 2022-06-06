@@ -77,4 +77,5 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 * Users can remove likes on posts
 
 ## Search
-* Users can search for other users on Pixtagram
+* Dynamic search-bar. Search-bar will change as user types.
+* Search-bar will send users to profile. Search is based on usernames
