@@ -82,3 +82,9 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 ## Search
 * Dynamic search-bar. Search-bar will change as user types.
 * Search-bar will send users to profile. Search is based on usernames
+
+# Future Features
+## Following
+Logged-in Users can
+* Follow other users
+* Be followed by other users
