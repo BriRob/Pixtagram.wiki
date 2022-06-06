@@ -54,6 +54,7 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 ***
 
 # Features 
+![signup]([Imgur](https://i.imgur.com/9ixITUDs.png))
 
 ## Users
 * Guest users can create a new account
