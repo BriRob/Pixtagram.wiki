@@ -137,10 +137,7 @@ Logged-in Users can
 * the search bar was particularly difficult to figure out. I had to work with creating a div that opens in a fixed position and displays items within it dynamically. I was able to find a react component download that helps with autocomplete and search functionality. It was difficult to use as it has its own attributes and ways of using CSS. It took me about a day of tinkering to figure it out and get it to work. Overall, it works more smoothly than building a custom component from scratch, and I was able to add my own style of code to that component. I will definitely be reusing that experience for future experiences.
 
 ```
-return (
-        <>
-
-            <Autocomplete
+<Autocomplete
                 id="users-search"
                 getOptionLabel={(jsonResults) => `${jsonResults.username}`}
                 options={jsonResults.length === 0 ? [] : jsonResults}
@@ -165,7 +162,4 @@ return (
                         placeholder='Search...'
                     />)}
             />
-        </>
-    )
-}
 ```
