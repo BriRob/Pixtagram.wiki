@@ -51,10 +51,12 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 
 6. Now you can use the Demo User or Create an account
 
+## Amazon Web Services S3
+* For setting up your AWS refer to this [guide](https://github.com/appacademy/Module-6-Resources/blob/main/group_project_resources/s3-for-uploads-with-flask.md)
+
 ***
 
 # Features 
-![signup]([Imgur](https://i.imgur.com/9ixITUDs.png))
 
 ## Users
 * Guest users can create a new account
