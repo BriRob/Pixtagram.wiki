@@ -7,7 +7,9 @@ Check out [Pixtagram](https://pixtagramapp.herokuapp.com/)
 
 [MVP Feature List](https://github.com/BriRob/Pixtagram/wiki/MVP-Feature-List) |
 [Database Scheme](https://github.com/BriRob/Pixtagram/wiki/Pixtagram-DB-Schema) |
-[User Stories](https://github.com/BriRob/Pixtagram/wiki/Pixtagram-User-Stories)
+[User Stories](https://github.com/BriRob/Pixtagram/wiki/Pixtagram-User-Stories) |
+[React Components](https://github.com/BriRob/Pixtagram/wiki/Pixtagram-Components) |
+[Routes](https://github.com/BriRob/Pixtagram/wiki/Front-End-Routes)
 
 
 ## Technologies Used
